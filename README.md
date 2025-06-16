@@ -140,7 +140,7 @@ sudo /usr/bin/python3.5
 import os
 os.system("/bin/bash")
 ```
-### 101. Accès au répertoire root
+### 11. Accès au répertoire root
 Accédez au répertoire /root et listez les fichiers.
 ```bash
 cd /root
@@ -177,3 +177,22 @@ Congratulations, You have successfully completed the challenge!
 Flag: 01Talent@nokOpA3eToFrU8r5sW1dipe2aky
 ```
 
+## 🔓 Exploits utilisés
+#### FTP ouvert : accès sans mot de passe → upload d’un reverse shell.
+#### Exécution PHP via HTTP : exécution du reverse shell.
+#### Fichier sensible lisible (important.txt) : fuite d'information.
+#### Script caché (.runme.sh) : mot de passe hashé (MD5) récupérable.
+#### Mot de passe faible (youaresmart) : crack facile via dictionnaire.
+#### SSH actif avec mot de passe : connexion en tant que shrek.
+#### Droits sudo mal configurés : shrek peut exécuter python3.5 en root.
+#### Shell root obtenu via Python : accès à /root/root.txt (flag).
+
+## 🛡️ Correctifs recommandés
+#### 🔐 Désactiver FTP anonyme ou le remplacer par SFTP sécurisé.
+#### 🚫 Bloquer l'exécution de fichiers uploadés (répertoire noexec).
+#### 🧾 Restreindre les permissions des fichiers sensibles.
+#### 🧠 Ne jamais laisser de hash MD5 accessible.
+#### 🔑 Utiliser des mots de passe forts ou l'authentification par clé SSH.
+#### 🔒 Désactiver l'accès SSH par mot de passe.
+#### ⚠️ Ne pas autoriser sudo sur des interpréteurs (bash, python…).
+#### 📊 Activer la journalisation et l’audit des accès root.

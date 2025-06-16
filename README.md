@@ -6,7 +6,7 @@ Ce projet consiste à exploiter une machine virtuelle pour obtenir un accès roo
 
 ### Fichiers fournis
 
-- **01-Local1.ova** : Machine virtuelle à installer 
+- **[01-Local1.ova](https://assets.01-edu.org/cybersecurity/local/01-Local.ova)** : Machine virtuelle à installer 
 
 ### SHA1 Checksums
 
@@ -16,7 +16,7 @@ Ce projet consiste à exploiter une machine virtuelle pour obtenir un accès roo
 
 ### 1. Installation de la machine virtuelle
 
-- Téléchargez et importez la machine virtuelle `01-Local1.ova` dans VirtualBox.
+- Téléchargez et importez la machine virtuelle `[01-Local1.ova]` dans VirtualBox.
 - Démarrez la machine virtuelle.
 
 ### 2. Découverte de l'adresse IP

@@ -177,22 +177,11 @@ Congratulations, You have successfully completed the challenge!
 Flag: 01Talent@nokOpA3eToFrU8r5sW1dipe2aky
 ```
 
-## 🔓 Exploits utilisés
+## 🔓 Exploits utilisés et les correctifs recommandés
 #### FTP ouvert : accès sans mot de passe → upload d’un reverse shell.
-#### Exécution PHP via HTTP : exécution du reverse shell.
-#### Fichier sensible lisible (important.txt) : fuite d'information.
-#### Script caché (.runme.sh) : mot de passe hashé (MD5) récupérable.
-#### Mot de passe faible (youaresmart) : crack facile via dictionnaire.
-#### SSH actif avec mot de passe : connexion en tant que shrek.
+- Désactiver l’accès FTP anonyme (anonymous_enable=NO dans vsftpd.conf).
+#### SSH actif avec mot de passe faible (youaresmart) : connexion en tant que shrek.
+- Forcer l’utilisation de clés SSH uniquement (PasswordAuthentication no dans sshd_config).
 #### Droits sudo mal configurés : shrek peut exécuter python3.5 en root.
-#### Shell root obtenu via Python : accès à /root/root.txt (flag).
-
-## 🛡️ Correctifs recommandés
-#### 🔐 Désactiver FTP anonyme ou le remplacer par SFTP sécurisé.
-#### 🚫 Bloquer l'exécution de fichiers uploadés (répertoire noexec).
-#### 🧾 Restreindre les permissions des fichiers sensibles.
-#### 🧠 Ne jamais laisser de hash MD5 accessible.
-#### 🔑 Utiliser des mots de passe forts ou l'authentification par clé SSH.
-#### 🔒 Désactiver l'accès SSH par mot de passe.
-#### ⚠️ Ne pas autoriser sudo sur des interpréteurs (bash, python…).
-#### 📊 Activer la journalisation et l’audit des accès root.
+- Éviter NOPASSWD sauf si absolument nécessaire et très contrôlé.
+- Ne jamais autoriser l’exécution de langages interprétés (bash, python, perl, etc.) via sudo, car ils peuvent exécuter n’importe quelle commande.

@@ -1,4 +1,4 @@
-# Privilege Escalation Project - 01-Local1
+# Local
 
 ## Description
 
@@ -55,7 +55,7 @@ put reverse.php
 
 ### 4. Declencher le Reverse Shell:
 
-On the attacker machine navigate to:
+Dans la machine cible aller vers:
 ```url
 http://[target_ip]/files/reverse.php
 ```
